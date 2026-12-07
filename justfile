@@ -6,7 +6,7 @@ default: ci
 ci: lint test
 
 # Needs actionlint and zizmor (brew install actionlint zizmor). CI pins
-# actionlint 1.7.12 and zizmor 1.30.1, and gives zizmor a token for its online
+# actionlint 1.7.12 and zizmor 1.33.1, and gives zizmor a token for its online
 # audits; locally it borrows the gh CLI's token when GH_TOKEN is unset.
 lint:
     actionlint
